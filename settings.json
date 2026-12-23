@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "cloudy-expanse.play.hosting",
+    "ip": "sapphire-mountainlake.play.hosting",
     "port": 25565,
     "version": "1.12.2",
     "try-creative": false
