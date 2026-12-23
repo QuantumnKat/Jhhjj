@@ -8,7 +8,7 @@
   "server": {
     "ip": "cloudy-expanse.play.hosting",
     "port": 25565,
-    "version": "",
+    "version": "1.12.2",
     "try-creative": false
   },
   "position": {
